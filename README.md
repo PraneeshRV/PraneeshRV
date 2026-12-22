@@ -1,31 +1,26 @@
-<img src="assets/hero.svg" width="100%" alt="Learning AI security. Praneesh R V, cybersecurity student at Amrita, class of 2027.">
+![Praneesh R V · AI security, CTFs and engineering](assets/profile-banner.jpg)
 
-I'm Praneesh, a final-year CSE (Cybersecurity) student at Amrita. I'm interested in AI security and learn by building projects and playing CTFs. Still figuring a lot of things out.
+I'm a final-year CSE (Cybersecurity) student at Amrita, exploring how AI agents fail under adversarial input. I build security tools and hands-on challenges, and learn by competing in CTFs.
 
-<a href="https://github.com/PraneeshRV/Agent-Redteaming-CTF-challs"><img src="assets/tile-ctf.svg" width="50%" alt="Agent CTF challenges I built around A2A injection and memory poisoning"></a><a href="https://github.com/PraneeshRV/Redcalibur2.0"><img src="assets/tile-redcalibur.svg" width="50%" alt="RedCalibur 2.0, a security tool project for finding and prioritising exposures"></a>
+[LinkedIn](https://www.linkedin.com/in/praneesh-r-v-3a81b221a/) · [Email](mailto:praneeshrv404@gmail.com)
 
-<a href="https://ctftime.org/team/375677"><img src="assets/hunter.svg" width="100%" alt="I play CTFs with Team Hunter. The team is 8th in India on CTFtime for 2026 as of 30 September 2026. 50+ CTFs played; 200+ players at L3m0nCTF 2025, where I built the website and platform and handled hosting."></a>
+## Selected work
 
-For **L3m0nCTF 2025**, I designed and built the website and full competition platform, and handled deployment, platform hosting, and challenge hosting.
+| Project | What I've built or contributed |
+| :--- | :--- |
+| **[Agentic AI CTFs](https://github.com/PraneeshRV/Agent-Redteaming-CTF-challs)** | Challenges exploring JSON injection over A2A and shared-memory poisoning in multi-agent systems. |
+| **[Crucible](https://github.com/PraneeshRV/crucible)** | An agent skill that tests competing explanations before consequential decisions. |
+| **[Granzion Labs](https://github.com/SecurinResearch/granzion-labs/pulls?q=is%3Apr+is%3Amerged+author%3APraneeshRV)** | Four AI attack scenarios contributed across two merged pull requests. |
+| **[RedCalibur](https://github.com/PraneeshRV/RedCalibur)** | AI-assisted reconnaissance and security assessment toolkit. |
+| **[BouldersGate](https://github.com/PraneeshRV/BouldersGate)** | An MCP server that negotiates compute resources before provisioning them. |
 
-<details open>
-<summary><b>More about me</b></summary>
-<br>
+## CTFs & community
 
-- **Securin:** research intern working on AI red teaming. Sep 2025 to May 2026.
-- **Joy IT Solutions:** AI developer intern working on an Azure recruitment-agent platform. Apr to Jun 2026.
-- **PJPT:** Practical Junior Penetration Tester, TCM Security. Certified in 2026.
-- **Amrita Vishwa Vidyapeetham:** B.Tech CSE (Cybersecurity), 2023 to 2027.
+I compete with [Team Hunter](https://ctftime.org/team/375677). For **L3m0nCTF 2025**, I built the event website and competition platform, and handled deployment, platform hosting and challenge hosting for over 200 players. The [space-themed CTFd theme](https://github.com/PraneeshRV/CTFd-stargaze-theme) is available on GitHub.
 
-</details>
+## Experience & education
 
-<details>
-<summary><b>Other projects and contributions</b></summary>
-<br>
-
-- [Crucible](https://github.com/PraneeshRV/crucible): a skill for checking an AI agent's claims against competing explanations.
-- [Granzion Labs](https://github.com/SecurinResearch/granzion-labs/pulls?q=is%3Apr+is%3Amerged+author%3APraneeshRV): contributed four attack scenarios across two merged PRs.
-
-</details>
-
-[praneeshrv.me](https://praneeshrv.me) · [my space-themed portfolio](https://praneeshrv.github.io/nabhasa/) · [LinkedIn](https://www.linkedin.com/in/praneesh-r-v-3a81b221a/) · [praneeshrv404@gmail.com](mailto:praneeshrv404@gmail.com)
+- **Securin** · AI red teaming research intern · Sep 2025 to May 2026
+- **Joy IT Solutions** · AI developer intern, Azure recruitment-agent platform · Apr to Jun 2026
+- **PJPT** · Practical Junior Penetration Tester, TCM Security · 2026
+- **Amrita Vishwa Vidyapeetham** · B.Tech CSE (Cybersecurity) · 2023 to 2027
